@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Please cite the preprint and this software supplement.
+type: software
+title: 'Proof and replay for The nonlinear normal branch at negative and zero net phonon strength'
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: Rens
+    given-names: Davis
+    affiliation: SuperMatics Inc.
+    orcid: 'https://orcid.org/0000-0001-5839-5197'
+repository-code: 'https://github.com/SuperMatics-Inc/dynamically-screened-nonlinear-gap'
+url: 'https://supermatics.io/research/dynamically-screened-nonlinear-gap'
+doi: 10.5281/zenodo.24694297
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24694295
+    description: Technical report (preprint)
+  - type: url
+    value: 'https://github.com/davrens101'
+    description: Davis Rens's personal GitHub profile
+preferred-citation:
+  type: report
+  title: 'The nonlinear normal branch at negative and zero net phonon strength'
+  authors:
+    - family-names: Rens
+      given-names: Davis
+      affiliation: SuperMatics Inc.
+      orcid: 'https://orcid.org/0000-0001-5839-5197'
+  year: 2026
+  institution:
+    name: SuperMatics Inc.
+  doi: 10.5281/zenodo.24694295

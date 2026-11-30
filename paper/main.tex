@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\dd}{\,\mathrm{d}}
+\title{The nonlinear normal branch at negative and zero net phonon strength}
+\author{Davis Rens\\SuperMatics Inc.\\\href{https://orcid.org/0000-0001-5839-5197}{ORCID 0000-0001-5839-5197}}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{center}\small Technical report \textbullet\ \href{https://doi.org/10.5281/zenodo.24694295}{10.5281/zenodo.24694295}\end{center}
+\begin{abstract}
+We study the energy-dependent normal-state equation and the linearized pairing
+onset in a dynamically screened full-band Eliashberg model. For one fast
+positive mode of frequency $E_* j^3$ and finitely many fixed negative modes,
+negative net strength gives an explicit $O(j^3)$ upper bound on the existence
+of any admissible bounded normal-state fixed point. At zero net strength the
+free-initialized normal branch persists at and above the lower end of an
+explicit $j^4$ energy scale; the bounded-gap linear onset lies between two
+constant multiples of that scale. The negative-strength finite-grid spectral
+samples do not establish a continuum crossing. The results concern a
+mathematical family, not a measured or predicted transition in a material.
+\end{abstract}
+
+\section{Model and onset criterion}
+We use assumptions A1--A4 of the full-band preprint~\cite{dynesc}, with fixed
+parabolic-band and plasma parameters $H,m,k_F,\epsilon_b,E_p,k_{\rm TF}>0$.
+A complementary spectral limit is studied in~\cite{dynpaper}; here the band
+and plasma parameters are held fixed while one mode frequency grows. Let
+$E=Hk_F^2/(2m)$, $a=H/(4m)$, $D=\sqrt{2m/H}/k_F$, and
+$\rho(y)=D\sqrt{y+E}$ for $y\ge-E$. Write $t=k_BT$, $x_n=2n+1$,
+$\omega_n=\pi t x_n$, and set $p(y)=\sqrt{2m(y+E)/H}$.
+For a fixed $\lambda>0$, positive-mode frequency $\Omega_j=E_*j^3$ with $E_*>0$,
+and negative modes $(\nu_r,\Xi_r)>0$ independent of $j$, define
+\begin{align*}
+f_\Omega(l;t)&=\frac{\Omega^2}{\Omega^2+(2\pi t l)^2},\\
+F_l(t)&=\lambda f_{\Omega_j}(l;t)-\sum_r\nu_r f_{\Xi_r}(l;t),
+\qquad S=F_0(t)=\lambda-\sum_r\nu_r .
+\end{align*}
+Set $X=\ell^\infty(\mathbb N_0;L^\infty([-E,\infty)))$ and
+$X_+=\{Z\in X: Z_n\ge1\text{ a.e. for every }n\}$.
+The full dynamic screened Coulomb transfer $R_l$ of~\cite{dynesc} enters the
+normal equation alongside $F_l$:
+\begin{align*}
+(T_tZ)_n(x)=1+\frac{t}{\omega_n}\sum_{q=0}^{\infty}\int_{-E}^{\infty}
+&\rho(y)\frac{\omega_qZ_q(y)}{(\omega_qZ_q(y))^2+y^2}\\[-2pt]
+&\times\bigl[F_{|n-q|}-F_{n+q+1}+R_{|n-q|}-R_{n+q+1}\bigr]\,\dd y ,
+\end{align*}
+where the Coulomb terms are evaluated at $(p(x),p(y);t)$. The pairing operator
+$K_t$ uses the even fold of $F_l$ minus the even fold of $S_l=A-R_l$, where
+$A$ is the bare Coulomb kernel. Both direct and reflected Coulomb transfers are
+retained. The normal branch used to define onset is the limit in $X_+$ of
+undamped iteration from $Z^{(0)}=1$. The quantity $k_BT_{\rm lin}(j)$ is the
+supremum of the energies on this branch where $K_t\phi=\phi$ has a nonzero
+solution in $X$, with empty supremum set to zero. At an existing branch point
+this is equivalent to an eigenvalue $1$ of the compact, self-adjoint weighted
+realization. A top spectral value greater than $1$ alone does not suffice.
+
+\section{Negative net strength: fixed-point exclusion}
+For $S<0$ define the following constants, all independent of $j$:
+The literals $1$ in $T_{\rm coul}$ and $T_0$ denote one chosen energy unit;
+the mode frequencies $\Omega_j$ and $\Xi_r$ are expressed in energy units.
+\begin{align*}
+t_{\rm neg}&=\sqrt{\frac{\sum_r\nu_r\Xi_r^2}{2\pi^2|S|}},
+&c_1&=\sqrt{\frac{2\sqrt3\,\zeta(3/2)\lambda}{\pi^2|S|}},\\
+K_0&=\frac{\lambda D\sqrt E}{3\pi c_1^2},
+&C_V&=\frac{26\cdot8^{1/4}H}{9\pi^{5/2}\epsilon_b\sqrt a},\\
+K_1&=\frac{3\lambda D}{\sqrt\pi}\left(\frac{1}{12c_1^2}+
+  \frac{\sqrt2\,\zeta(3/2)}{2\pi^2c_1^2}\right),
+&T_{\rm coul}&=\left(\frac{8\sqrt2 C_V\sqrt{K_1}}{\sqrt\pi D|S|}\right)^{4/3}+1 ,\\
+T_0&=\max\left\{t_{\rm neg},\frac{4ak_F^2}{\pi},E_p,1,C_V^2,
+   \frac{(2+K_0)^2}{K_1^2},T_{\rm coul}\right\} .
+\end{align*}
+The threshold for every $j\ge1$ is
+\begin{equation}
+  t_{\rm break}(j)=\max\{T_0,c_1 E_*j^3\} .\label{eq:break}
+\end{equation}
+For $t\ge t_{\rm break}(j)$, no $Z\in X_+$ satisfies $T_tZ=Z$, including
+energy-dependent or arbitrarily large finite-norm candidates. In particular
+$k_BT_{\rm lin}(j)\le t_{\rm break}(j)=O(j^3)$; there is no matching lower bound
+here. The proof uses a strictly negative diagonal, a bound on the off-diagonal
+phonon sum, and a bound on the full screened normal Coulomb term. For a
+hypothetical fixed point with $M=\|Z\|_X$, these imply $M\le16K_1^2t$.
+A weighted large-index estimate for the integrated normal factor then gives
+incompatible lower and upper bounds at $t\ge T_{\rm coul}$. The proof does
+not require an intermediate-temperature branch or a uniform bound on $M$.
+
+\paragraph{Numerical evidence only.}
+With $j=20$, $m=1/2$ and $H,k_F,\epsilon_b,E_p,k_{\rm TF},E_*,\Xi_1$ all one,
+the stronger-coupling sample $(\lambda,\nu_1)=(1,2)$ gives a second-largest
+positive returned Ritz value about $0.987227$ at $t=80$ and $1.002728$ at
+$t=120$. The weaker sample $(0.1,0.2)$ is below one in this statistic at all
+eight converged temperatures. These are float64 samples with 160 Matsubara
+indices and 44 momentum quadrature nodes up to $p=10^5$. The eigensolver
+requests ten Ritz values by largest magnitude, not a certified positive
+spectral ordering. No continuum branch, crossing, no-crossing result, or
+crossing interval follows from these data.
+
+\section{Zero net strength: two-sided onset scale}
+Let $S=0$ and $t_*=(\lambda D)^{2/3}E_*^{4/3}j^4$. For all sufficiently
+large $j$ the free-initialized normal branch exists for $t\ge0.100t_*$,
+is continuous in $X$ and obeys $1\le Z_n\le4.16$.
+The proof contracts the normal map in the complete affine space
+$1+X_w$, where $X_w$ is normed by $\sup_n\|u_n\|_\infty/w_n$ and
+$w_n=x_n^{-1}+0.02x_n^{-1/2}$ except at $n=0$, where the weight is
+multiplied by $1.15$. A pointwise derivative envelope bounds differences
+of arbitrary energy-dependent profiles in the invariant boxes. The resulting
+branch embeds continuously in $X$.
+A Schur bound gives no eigenvalue one at or above $0.30t_*$; an eight-mode
+Rayleigh witness gives a top spectral value greater than one at $0.100t_*$.
+Compactness and norm continuity on the interval give a crossing, with a
+nonzero eigenfunction in $X$. Consequently
+\begin{equation*}
+  0.100(\lambda D)^{2/3}E_*^{4/3}j^4< k_BT_{\rm lin}(j)
+  \le0.30(\lambda D)^{2/3}E_*^{4/3}j^4 .
+\end{equation*}
+The limiting Rayleigh witness has a certified lower bound greater than
+$1.033$. For the contraction and spectral estimates, analytic tail bounds
+are combined with 50-digit outward-rounded interval checks of the finite
+inequalities. The separate finite-$j$ matrix calculation gives heuristic
+Rayleigh estimates and is not part of the proof. Neither result addresses solutions outside the stated
+spaces, a nonlinear paired-state onset, or any real material.
+
+\section*{Acknowledgments and disclosures}
+This work was supported by SuperMatics Inc., which employs the author and provided computing resources; no external grant was received.
+
+AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI agents carried out the independent reviews.
+
+This preprint has not been peer reviewed.
+
+\section*{Data availability}
+The proofs, model reference, replay scripts and recorded receipts accompany
+this report in the software supplement,
+\href{https://doi.org/10.5281/zenodo.24694297}{10.5281/zenodo.24694297}.
+
+\begin{thebibliography}{9}
+\bibitem{dynpaper} D. Rens, \emph{A spectral limit for a dynamically screened pairing onset}. Preprint (2026). \href{https://doi.org/10.5281/zenodo.24694259}{10.5281/zenodo.24694259}.
+\bibitem{dynesc} D. Rens, \emph{Unbounded Linear Onset Escape in a Dynamically Screened Full-Band Eliashberg Model with Fast Phonon Modes}. Preprint (2026). \href{https://doi.org/10.5281/zenodo.24694271}{10.5281/zenodo.24694271}.
+\end{thebibliography}
+\end{document}
