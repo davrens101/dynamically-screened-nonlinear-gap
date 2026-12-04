@@ -19,7 +19,7 @@ For a mathematical fast-mode family with full dynamic screening, negative net ph
 | [`dependency/main-R2.tex`](dependency/main-R2.tex) | Line-stable mathematical reference for the two proofs. Bibliographic authority is the full-band preprint cited above. |
 | [`REPLAY.md`](REPLAY.md) | Commands, exit codes and the R2 proof, replay and receipt digests. |
 
-This work was supported by SuperMatics Inc., which employs the author and provided computing resources; no external grant was received.
+This work was supported by SuperMatics Inc., which employed the author at the time and provided computing resources; no external grant was received.
 
 AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI agents carried out the independent reviews.
 
