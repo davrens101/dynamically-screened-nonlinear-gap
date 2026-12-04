@@ -1,8 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24694295>
-
 # The nonlinear normal branch at negative and zero net phonon strength
+
+Compare the negative and zero net strength branches in a dynamically screened fast-phonon family.
+
+**Preprint, sole author: Davis Rens.**
+
+[Replay instructions and reference digests](REPLAY.md)
+
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197), [davrens101](https://github.com/davrens101)).
 
@@ -24,3 +27,5 @@ This work was supported by SuperMatics Inc., which employed the author at the ti
 AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI agents carried out the independent reviews.
 
 This preprint has not been peer reviewed. The code is Apache-2.0; the report is CC BY 4.0.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
