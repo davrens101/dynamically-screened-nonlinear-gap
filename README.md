@@ -1,10 +1,10 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/dynamically-screened-nonlinear-gap; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24694295>
 
 # The nonlinear normal branch at negative and zero net phonon strength
 
-Davis Rens, SuperMatics Inc. ([ORCID](https://orcid.org/0000-0001-5839-5197), [davrens101](https://github.com/davrens101)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID](https://orcid.org/0000-0001-5839-5197), [davrens101](https://github.com/davrens101)).
 
 - [Technical report PDF](paper/dynamically-screened-nonlinear-gap.pdf) · DOI [10.5281/zenodo.24694295](https://doi.org/10.5281/zenodo.24694295)
 - Software supplement DOI [10.5281/zenodo.24694297](https://doi.org/10.5281/zenodo.24694297)
